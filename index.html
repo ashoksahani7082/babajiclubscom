@@ -1,39 +1,55 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#eef7ff">
-  <meta name="description" content="BABAJICLUBS — download the Android app.">
-  <title>BABAJICLUBS | Official App</title>
+  <meta name="theme-color" content="#f5e8ff">
+  <meta name="description" content="Babaji Khaiwal App — ऐप की जानकारी और डाउनलोड।">
+  <title>BABAJI KHAIWAL | Official App</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <style>
-    :root{--bg:#f3f9ff;--surface:#fff;--line:#d9eafb;--accent:#3996e8;--accent2:#176fc2;--text:#1d2b3a;--muted:#718096}
-    *{box-sizing:border-box}html{min-height:100%;overflow-x:hidden}
-    body{margin:0;min-height:100vh;display:grid;place-items:center;padding:28px 18px;color:var(--text);font-family:Inter,system-ui,sans-serif;background:radial-gradient(ellipse at 50% 8%,rgba(73,163,239,.13),transparent 40%),radial-gradient(ellipse at 8% 90%,rgba(91,177,245,.10),transparent 34%),linear-gradient(145deg,#f8fcff 0%,#edf6ff 55%,#f7fbff 100%);overflow-x:hidden}
-    .ambient{position:fixed;inset:0;pointer-events:none;overflow:hidden}.orb{position:absolute;border-radius:50%;filter:blur(2px);opacity:.65;animation:float 13s ease-in-out infinite}.orb.one{width:230px;height:230px;background:rgba(74,161,235,.13);top:7%;left:-90px}.orb.two{width:300px;height:300px;background:rgba(74,161,235,.10);bottom:-110px;right:-90px;animation-delay:-5s}.orb.three{width:90px;height:90px;background:rgba(74,161,235,.12);top:18%;right:13%;animation-delay:-8s}
-    @keyframes float{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(18px,-24px,0)}}
-    .wrap{width:min(100%,460px);position:relative;z-index:1}.topline{display:flex;align-items:center;justify-content:center;gap:9px;margin-bottom:20px;color:#718096;font-size:12px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700}.topline:before,.topline:after{content:"";height:1px;width:34px;background:linear-gradient(90deg,transparent,var(--accent))}.topline:after{transform:scaleX(-1)}
-    .card{position:relative;text-align:center;padding:36px 28px 30px;border-radius:28px;background:linear-gradient(135deg,rgba(255,255,255,.97),rgba(248,252,255,.98));border:1px solid rgba(83,157,219,.24);box-shadow:0 24px 70px rgba(55,111,159,.13),inset 0 1px 0 #fff;backdrop-filter:blur(24px) saturate(150%);-webkit-backdrop-filter:blur(24px) saturate(150%);overflow:hidden}
-    .card:before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(125deg,rgba(255,255,255,.6),transparent 35%,transparent 72%,rgba(89,169,235,.08))}
-    .logo-ring{width:156px;height:156px;margin:0 auto 25px;padding:5px;border-radius:50%;background:linear-gradient(145deg,#6db9f3,#2586d7 55%,#176fc2);box-shadow:0 0 0 5px rgba(57,150,232,.08),0 0 28px rgba(57,150,232,.20)}
-    .logo-inner{width:100%;height:100%;display:grid;place-items:center;border-radius:50%;background:linear-gradient(145deg,#fff,#f2f9ff);overflow:hidden;border:2px solid rgba(57,150,232,.18)}
-    .logo-inner span{color:#237fc9;font-size:66px;line-height:1;font-weight:900;letter-spacing:-4px}
-    h1{margin:0;font-size:clamp(27px,7vw,35px);line-height:1.15;letter-spacing:-1.2px;font-weight:800}h1 span{color:var(--accent2)}
-    .subtitle{color:var(--muted);font-size:14px;line-height:1.7;margin:13px auto 22px;max-width:320px}
-    .status{display:inline-flex;align-items:center;gap:8px;padding:8px 13px;margin-bottom:25px;border:1px solid rgba(57,150,232,.18);border-radius:30px;color:#246fae;background:rgba(57,150,232,.07);font-size:11px;font-weight:700;letter-spacing:.8px;text-transform:uppercase}
-    .dot{width:7px;height:7px;border-radius:50%;background:#3996e8;box-shadow:0 0 10px #3996e8}
-    .download{display:flex;justify-content:center;align-items:center;gap:11px;width:100%;min-height:58px;padding:15px 20px;border-radius:15px;color:#fff;text-decoration:none;font-size:15px;font-weight:800;letter-spacing:.2px;background:linear-gradient(100deg,#2586d7,#55a9ee);box-shadow:0 9px 26px rgba(37,134,215,.22),inset 0 1px rgba(255,255,255,.45);transition:transform .2s ease,box-shadow .2s ease}
-    .download:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(37,134,215,.28)}.download:active{transform:translateY(0)}.download svg{width:20px;height:20px}
-    .file-note{margin:12px 0 0;color:#8795a5;font-size:11px}.divider{height:1px;margin:27px 0 22px;background:linear-gradient(90deg,transparent,rgba(57,150,232,.22),transparent)}
-    .steps-title{margin:0 0 15px;color:#26394c;font-size:13px;font-weight:700}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-    .step{padding:13px 7px;border:1px solid rgba(57,150,232,.15);border-radius:13px;background:linear-gradient(145deg,#fff,#f4faff);box-shadow:inset 0 1px rgba(255,255,255,.9)}
-    .step b{display:grid;place-items:center;width:25px;height:25px;margin:0 auto 8px;border-radius:50%;color:#fff;background:var(--accent);font-size:11px}.step span{display:block;color:#65778a;font-size:10px;line-height:1.45}
-    footer{text-align:center;margin-top:18px;color:#8795a5;font-size:11px;letter-spacing:.2px}
-    @media(max-width:380px){.card{padding:30px 19px 24px}.steps{gap:6px}.step{padding:11px 4px}}
-    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+    :root{--purple:#7948e8;--pink:#e34db8;--ink:#6242bd;--muted:#81788f;--line:rgba(143,104,226,.38)}
+    *{box-sizing:border-box}
+    html{min-height:100%;overflow-x:hidden}
+    body{margin:0;min-height:100vh;padding:18px 14px 24px;display:flex;justify-content:center;align-items:flex-start;color:var(--ink);font-family:'Noto Sans Devanagari',Inter,system-ui,sans-serif;background:linear-gradient(115deg,#f7d4f0 0%,#eee5ff 48%,#cbdcff 100%);overflow-x:hidden}
+    body:before,body:after{content:"";position:fixed;z-index:0;pointer-events:none;border-radius:50%;filter:blur(60px);opacity:.48}
+    body:before{width:320px;height:320px;left:-160px;top:22%;background:#ffb6e9}
+    body:after{width:360px;height:360px;right:-180px;top:38%;background:#a9caff}
+    .page{position:relative;z-index:1;width:min(100%,490px);text-align:center}
+    .tag{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:7px 17px;border-radius:30px;color:#fff;font:800 11px Inter,sans-serif;letter-spacing:.35px;background:linear-gradient(100deg,#8048ec,#e04eb7);box-shadow:0 5px 14px #b47be866}
+    .seal{width:82px;height:82px;margin:12px auto 7px;padding:5px;border-radius:50%;background:linear-gradient(135deg,#8c4bea,#ee67c4);box-shadow:0 5px 16px #9b66d94a}
+    .seal-inner{height:100%;border:2px solid #fff;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#fff 0 54%,#f7eaff 55%);color:#7143c6}
+    .seal-inner strong{font:900 21px Inter,sans-serif;letter-spacing:-1.5px}
+    .seal-inner small{display:block;font:800 6px Inter,sans-serif;letter-spacing:.6px;margin-top:1px}
+    h1{margin:5px 0 2px;font:900 clamp(27px,7vw,35px)/1.2 Inter,'Noto Sans Devanagari',sans-serif;letter-spacing:-.8px;color:#7045d4}
+    .slogan{margin:4px 0;color:#d64b9f;font-size:18px;font-weight:900}
+    .name-hi{margin:7px 0 10px;font-size:20px;font-weight:900;color:#7047c7}
+    .rule{width:82px;height:4px;margin:13px auto 12px;border-radius:8px;background:linear-gradient(90deg,#8148eb,#e64fb8)}
+    .intro{padding:14px 12px;margin:0 0 12px;border:1px solid var(--line);border-radius:17px;background:#ffffff70;box-shadow:0 5px 18px #8d6ac51a}
+    .intro strong{display:block;font-size:18px;font-weight:900;color:#7045c8}
+    .intro p{margin:4px 0 0;color:var(--muted);font-size:12px}
+    .rate{padding:17px 12px 14px;margin-bottom:12px;border:2px solid #fff;border-radius:18px;color:#fff;background:linear-gradient(110deg,#8048eb,#df4bb8);box-shadow:0 7px 18px #a65bd53b}
+    .rate-label{font-size:13px;font-weight:800}
+    .rate-value{margin:5px 0 7px;color:#fff36c;font:900 clamp(31px,8vw,42px) Inter,'Noto Sans Devanagari',sans-serif;letter-spacing:-1px}
+    .rate small{font-size:11px;color:#fff0ff}
+    .features{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:12px}
+    .feature{padding:14px 8px 12px;border:1px solid var(--line);border-radius:16px;background:#ffffffc9;box-shadow:0 4px 12px #8060b51a}
+    .feature .emoji{font-size:21px;line-height:1.3}
+    .feature strong{display:block;margin:5px 0 2px;font-size:13px;font-weight:900;color:#7045c8}
+    .feature p{margin:0;color:var(--muted);font-size:10px;line-height:1.5}
+    .download-panel{padding:15px 14px 13px;border:1px solid var(--line);border-radius:19px;background:#ffffff82;box-shadow:0 7px 20px #8b65c522}
+    .download-title{margin:0;color:#7548d5;font:900 21px Inter,'Noto Sans Devanagari',sans-serif}
+    .download-panel p{margin:6px 0 12px;color:var(--muted);font-size:12px}
+    .download{display:flex;align-items:center;justify-content:center;gap:10px;min-height:63px;width:100%;padding:13px;border:2px solid #fff;border-radius:15px;color:#fff;text-decoration:none;font:900 21px Inter,'Noto Sans Devanagari',sans-serif;background:linear-gradient(100deg,#8248ed,#ed4db8);box-shadow:0 5px 0 #8648d4,0 9px 20px #d94dbd42;transition:transform .18s ease,filter .18s ease}
+    .download:hover{filter:brightness(1.06);transform:translateY(-2px)}
+    .download:active{transform:translateY(2px);box-shadow:0 2px 0 #8648d4}
+    .download-note{margin:10px 0 0!important;font-size:10px!important}
+    footer{margin:15px 0 0;color:#7654c1;font-size:11px;font-weight:800}
+    .disclaimer{margin:4px 0 0;color:#827b8c;font-size:10px;font-weight:500}
+    @media(max-width:360px){body{padding:14px 10px}.seal{width:74px;height:74px}.feature{padding:12px 5px}.download{font-size:18px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important}}
   </style>
   <!-- Meta Pixel Code -->
   <script>
@@ -44,29 +60,47 @@
   <!-- End Meta Pixel Code -->
 </head>
 <body>
-  <div class="ambient" aria-hidden="true"><i class="orb one"></i><i class="orb two"></i><i class="orb three"></i></div>
-  <main class="wrap">
-    <div class="topline">Welcome to</div>
-    <section class="card">
-      <div class="logo-ring"><div class="logo-inner"><span>B</span></div></div>
-      <h1><span>BABAJI</span>CLUBS</h1>
-      <p class="subtitle">Your app is ready. Download the Android application using the button below.</p>
-      <div class="status"><i class="dot"></i> Android app available</div>
-      <a class="download" href="./babajiclubscom.apk" download="babajiclubscom.apk">
-        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 17v3h14v-3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        Download APK
-      </a>
-      <p class="file-note">Android application package • Direct download</p>
-      <div class="divider"></div>
-      <p class="steps-title">How to install</p>
-      <div class="steps">
-        <div class="step"><b>1</b><span>Tap Download APK</span></div>
-        <div class="step"><b>2</b><span>Open the downloaded file</span></div>
-        <div class="step"><b>3</b><span>Follow install prompt</span></div>
+  <main class="page">
+    <div class="tag">✦ BABAJI KHAIWAL ✦</div>
+    <div class="seal"><div class="seal-inner"><div><strong>BK</strong><small>BABAJI KHAIWAL</small></div></div></div>
+    <h1>BABAJI KHAIWAL</h1>
+    <div class="slogan">🔥 भरोसे का एक ही नाम 🔥</div>
+    <div class="name-hi">👑 बाबाजी खाईवाल 👑</div>
+    <div class="rule"></div>
+
+    <section class="intro">
+      <strong>✨ बाबाजी खाईवाल ऐप ✨</strong>
+      <p>ऐप की जानकारी और उपलब्ध सुविधाएँ</p>
+    </section>
+
+    <section class="rate">
+      <div class="rate-label">💰 रेट की जानकारी</div>
+      <div class="rate-value">₹10 के ₹980</div>
+      <small>लागू शर्तों और वास्तविक उपलब्धता की पुष्टि करें।</small>
+    </section>
+
+    <section class="features">
+      <div class="feature">
+        <div class="emoji">⏰</div>
+        <strong>24 घंटे सिस्टम</strong>
+        <p>उपलब्धता और लागू शर्तों के अधीन।</p>
+      </div>
+      <div class="feature">
+        <div class="emoji">📱</div>
+        <strong>ऐप डाउनलोड</strong>
+        <p>डाउनलोड लिंक नीचे उपलब्ध है।</p>
       </div>
     </section>
-    <footer>© <span id="year"></span> BABAJICLUBS. All rights reserved.</footer>
+
+    <section class="download-panel">
+      <h2 class="download-title">📥 DOWNLOAD APP</h2>
+      <p>ऐप डाउनलोड करने के लिए नीचे क्लिक करें।</p>
+      <a class="download" href="./babajiclubscom.apk" download="babajiclubscom.apk">⬇ DOWNLOAD NOW</a>
+      <p class="download-note">डाउनलोड होने के बाद APK को खोलकर इंस्टॉल करें।</p>
+    </section>
+
+    <footer>भरोसे का एक ही नाम — बाबाजी खाईवाल</footer>
+    <div class="disclaimer">सभी सुविधाएँ लागू शर्तों एवं वास्तविक उपलब्धता के अधीन हैं।</div>
   </main>
-  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body>
 </html>
