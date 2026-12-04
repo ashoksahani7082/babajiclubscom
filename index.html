@@ -191,13 +191,25 @@ footer{color:#9b8c6c!important}
   body{background:linear-gradient(145deg,#fffdf6,#fff3d1 55%,#fff9eb)!important}
 }
 </style>
-\n</head>
+\n
+<style id="babaji-lettermark">
+.babaji-mark{
+  display:grid;place-items:center;width:100%;height:100%;
+  color:#9b711c;font-family:Inter,system-ui,sans-serif;
+  font-size:92px;font-weight:800;line-height:1;
+  letter-spacing:-7px;text-shadow:0 3px 0 rgba(255,255,255,.75),0 8px 18px rgba(150,105,20,.16);
+  transform:translateX(-3px);
+}
+@media(max-width:600px){.babaji-mark{font-size:68px;letter-spacing:-5px}}
+</style>
+
+</head>
 <body>
 <div class="ambient" aria-hidden="true"><i class="orb one"></i><i class="orb two"></i><i class="orb three"></i></div>
   <main class="wrap">
     <div class="topline">Welcome to</div>
     <section class="card">
-      <div class="logo-ring"><div class="logo-inner"><img src="./logo%20(2).png" alt="Babaji Club logo" /></div></div>
+      <div class="logo-ring" role="img" aria-label="Babaji Club"><div class="logo-inner"><span class="babaji-mark">B</span></div></div>
       <h1>Babaji <span>Club</span></h1>
       <p class="subtitle">Your app is ready. Download the Android application using the button below.</p>
       <div class="status"><i class="dot"></i> Android app available</div>
