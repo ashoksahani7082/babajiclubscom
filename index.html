@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#061b1b" />
+  <meta name="theme-color" content="#fff8e6" />
   <meta name="description" content="Babaji Club — Android app download." />
   <title>Babaji Club | Official App</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -129,7 +129,69 @@ html{overflow-x:hidden;overflow-y:auto;min-height:100%;}body{padding-top:72px!im
 @media(max-width:350px){body{padding-left:8px;padding-right:8px}.card{padding-left:12px;padding-right:12px}.logo-ring{width:94px;height:94px}.subtitle{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.orb,.logo-ring,.download,.card,.step{animation:none!important;transition:none!important}}
 </style>
-</head>
+
+<style id="babaji-cream-light">
+:root{
+  --bg:#fff8e8;
+  --surface:#fffdf6;
+  --line:rgba(211,164,62,.38);
+  --accent:#c99a32;
+  --accent2:#f2c94c;
+  --text:#342d20;
+  --muted:#786d58;
+}
+body{
+  color:var(--text)!important;
+  background:
+    radial-gradient(ellipse at 50% 8%,rgba(255,220,130,.42),transparent 42%),
+    radial-gradient(ellipse at 8% 88%,rgba(255,235,184,.58),transparent 38%),
+    linear-gradient(145deg,#fffdf6 0%,#fff5d9 52%,#fff9eb 100%)!important;
+}
+.topline{color:#8c7444!important}
+.topline:before,.topline:after{background:linear-gradient(90deg,transparent,#d5ad54)!important}
+.card{
+  background:linear-gradient(145deg,rgba(255,255,250,.97),rgba(255,247,222,.97))!important;
+  border-color:rgba(211,164,62,.4)!important;
+  box-shadow:0 22px 65px rgba(133,102,39,.14),inset 0 1px rgba(255,255,255,.95)!important;
+}
+.card:before{background:linear-gradient(135deg,rgba(221,179,83,.75),transparent 38%,transparent 68%,rgba(255,213,105,.7))!important}
+.logo-ring{
+  background:linear-gradient(145deg,#d5a63d,#f8d979 48%,#c18c28)!important;
+  box-shadow:0 0 0 4px rgba(220,177,78,.15),0 0 28px rgba(220,177,78,.2)!important;
+}
+.logo-inner{background:linear-gradient(145deg,#fffef9,#fff4d5)!important;border-color:rgba(222,177,69,.85)!important}
+h1{color:#332b1d!important}
+h1 span{color:#bd8b20!important}
+.subtitle{color:#75684f!important}
+.status{
+  color:#72551b!important;
+  border-color:rgba(205,160,55,.38)!important;
+  background:rgba(245,211,125,.2)!important;
+}
+.dot{background:#d9a82f!important;box-shadow:0 0 10px rgba(217,168,47,.55)!important}
+.download{
+  color:#3e3011!important;
+  background:linear-gradient(100deg,#f2c94c,#ffe9a1)!important;
+  box-shadow:0 9px 26px rgba(198,151,40,.2),inset 0 1px rgba(255,255,255,.85)!important;
+}
+.download:hover{box-shadow:0 14px 34px rgba(198,151,40,.28)!important}
+.file-note{color:#8b7b5c!important}
+.divider{background:linear-gradient(90deg,transparent,rgba(201,154,50,.35),transparent)!important}
+.steps-title{color:#514329!important}
+.step{border-color:rgba(205,160,55,.3)!important;background:rgba(255,255,255,.55)!important}
+.step b{color:#49370e!important;background:#f2c94c!important}
+.step span{color:#75684f!important}
+footer{color:#9b8c6c!important}
+.orb.one{background:rgba(242,201,76,.22)!important}
+.orb.two{background:rgba(222,183,94,.2)!important}
+.orb.three{background:rgba(255,210,90,.2)!important}
+.pb-attribution{color:#988b70!important}
+.pb-attribution a{color:#98701c!important}
+@media(max-width:600px){
+  body{background:linear-gradient(145deg,#fffdf6,#fff3d1 55%,#fff9eb)!important}
+}
+</style>
+\n</head>
 <body>
 <div class="ambient" aria-hidden="true"><i class="orb one"></i><i class="orb two"></i><i class="orb three"></i></div>
   <main class="wrap">
