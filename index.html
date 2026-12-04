@@ -21,6 +21,8 @@
     * { box-sizing: border-box; }
     html { min-height: 100%; }
     body {
+      overflow-x: hidden;
+      width: 100%;
       margin: 0;
       min-height: 100vh;
       padding: 34px 16px 28px;
@@ -135,6 +137,57 @@
       .step { min-height: auto; flex-direction: row; justify-content: flex-start; text-align: left; padding: 12px; }
     }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
+
+    /* Mobile-first motion polish */
+    @keyframes pageEnter {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes logoFloat {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-7px); }
+    }
+    @keyframes buttonPulse {
+      0%, 100% { box-shadow: 0 8px 0 #65192a, 0 17px 30px rgba(123,30,49,.19); }
+      50% { box-shadow: 0 8px 0 #65192a, 0 17px 34px rgba(123,30,49,.30), 0 0 0 7px rgba(143,38,59,.07); }
+    }
+    .welcome { animation: pageEnter .65s ease both; }
+    .panel { animation: pageEnter .75s .08s ease both; }
+    .logo { animation: logoFloat 4s ease-in-out 1s infinite; }
+    .download { animation: buttonPulse 3s ease-in-out 1.5s infinite; }
+    .step {
+      transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+      animation: pageEnter .55s ease both;
+    }
+    .step:nth-child(2) { animation-delay: .12s; }
+    .step:nth-child(3) { animation-delay: .24s; }
+    .step:hover {
+      transform: translateY(-5px);
+      border-color: #d9b9ad;
+      box-shadow: 0 10px 24px rgba(94,56,43,.09);
+    }
+    .download:focus-visible {
+      outline: 3px solid #c58b98;
+      outline-offset: 5px;
+    }
+    @media (max-width: 520px) {
+      body { min-height: 100svh; }
+      .wrap { width: 100%; max-width: 690px; }
+      .panel { width: 100%; }
+      .download { gap: 10px; padding: 16px 12px; }
+      .file-note { line-height: 1.6; }
+      .step { overflow-wrap: anywhere; }
+    }
+    @media (hover: none) {
+      .step:hover { transform: none; box-shadow: none; }
+      .download:hover { transform: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .welcome, .panel, .logo, .download, .step {
+        animation: none !important;
+      }
+      .step, .download { transition: none !important; }
+    }
   </style>
   <!-- Meta Pixel: existing page-view configuration retained -->
   <script>
