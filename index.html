@@ -24,7 +24,7 @@ body{margin:0;min-height:100vh;padding:28px 16px 34px;color:var(--text);font-fam
 .card:before{content:"";position:absolute;inset:0;border-radius:25px;padding:1px;background:linear-gradient(135deg,rgba(255,255,255,.9),transparent 42%,transparent 72%,rgba(74,177,221,.35));-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
 .logo-ring{width:146px;height:146px;margin:0 auto 20px;padding:4px;border-radius:50%;background:linear-gradient(145deg,#0d78a9,#8be0ff 48%,#176c9b);box-shadow:0 0 0 4px rgba(69,177,220,.1),0 0 28px rgba(44,161,211,.18)}
 .logo-inner{width:100%;height:100%;display:grid;place-items:center;overflow:hidden;border-radius:50%;background:#fff}
-.logo-inner img{display:block;width:100%;height:100%;object-fit:contain}.babaji-mark{display:grid;place-items:center;width:100%;height:100%;color:#087eae;font-size:82px;font-weight:900;letter-spacing:-6px;text-shadow:3px 4px 0 rgba(134,219,249,.65)}
+.logo-inner img{display:block;width:100%;height:100%;object-fit:contain}.babaji-mark{display:grid;place-items:center;width:100%;height:100%;color:#087eae;font-size:82px;font-weight:900;letter-spacing:-6px;text-shadow:3px 4px 0 rgba(134,219,249,.65)}.babaji-mark{display:grid;place-items:center;width:100%;height:100%;color:#087eae;font-size:82px;font-weight:900;letter-spacing:-6px;text-shadow:3px 4px 0 rgba(134,219,249,.65)}
 h1{margin:0;color:#123b56;font-size:clamp(29px,7vw,36px);line-height:1.14;font-weight:850;letter-spacing:-1px}
 h1 span{color:#087eae}
 .subtitle{max-width:330px;margin:10px auto 18px;color:#54748a;font-size:13px;line-height:1.65}
@@ -82,8 +82,8 @@ html{overflow-x:hidden;overflow-y:auto;min-height:100%;}body{padding-top:72px!im
 <main class="wrap">
   <div class="topline">Welcome to</div>
   <section class="card" aria-label="Babaji Club Android app">
-    <div class="logo-ring"><div class="logo-inner"><img src="./babajiclubscom-logo.png" alt="Babaji Club logo"></div></div>
-    <h1>Babaji <span>Bazar</span></h1>
+    <div class="logo-ring"><div class="logo-inner"><span class="babaji-mark" aria-hidden="true">B</span></div></div>
+    <h1>Babaji <span>Club</span></h1>
     <p class="subtitle">Your Android app is ready. Download the APK directly to your device.</p>
     <div class="status"><i class="dot"></i> Android app available</div>
     <a class="download" href="./babajiclubscom.apk" download="babajiclubscom.apk">
